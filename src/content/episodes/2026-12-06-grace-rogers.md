@@ -60,6 +60,6 @@ So, this one is for the ladies—a reminder that you don’t have to wear your b
  ## Sung Mountains - Berries 
  Sarah: **"** I love the textures within this track,  **"** 
  ## Sluice - New Leicester 
- Sarah: **"** Stuck by this creaking of the organ at the track's start. It widens before us like an inhale that hesitates, wondering if it should go on. And the lyrics here are just the same, at once swelling with nostalgia but then pulled onward by little lights of hope for days to come. The ridges of sound seem to sneak up from the sparseness and silence, so seamless that we only trace them back when the quiet creeps back in. **"** 
+ Sarah: **"** Struck by this creaking of the organ at the track's start. It widens before us like an inhale that hesitates, wondering if it should go on. And the lyrics here are just the same, at once swelling with nostalgia but then pulled onward by little lights of hope for days to come. The ridges of sound seem to sneak up from the sparseness and silence, so seamless that we only trace them back when the quiet creeps back in. **"** 
 
  Thank you...
