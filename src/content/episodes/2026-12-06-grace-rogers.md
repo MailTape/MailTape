@@ -37,7 +37,7 @@ track7:
   color: dreamy
   link: https://df.mailta.pe/622/track7.mp3
 description: This morning we're delighted to welcome Grace Rogers to MailTape ! Based in Louisville, Kentucky and raised with the sounds of old time and traditional string band music from Bath County, her releases...
-image: ''
+image: https://df.mailta.pe/img/fbpic622.webp
 musiColor: ''
 alignY: ''
 ---
