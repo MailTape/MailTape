@@ -20,10 +20,22 @@ track3:
   title: Tropical Trash - Enemy Slab
   color: trippy
   link: https://df.mailta.pe/622/track3.mp3
-track4: null
-track5: null
-track6: null
-track7: null
+track4:
+  title: Grace Rogers - Smoke 'Em
+  color: vibrant
+  link: https://df.mailta.pe/622/track4.mp3
+track5:
+  title: Fatou Seidi Ghali - Migrid Noulhawan
+  color: bliss
+  link: https://df.mailta.pe/622/track5.mp3
+track6:
+  title: Sung Mountains - Berries
+  color: dreamy
+  link: https://df.mailta.pe/622/track6.mp3
+track7:
+  title: Sluice - New Leicester
+  color: dreamy
+  link: https://df.mailta.pe/622/track7.mp3
 description: This morning we're delighted to welcome Grace Rogers to MailTape ! Based out of Louisville, Kentucky and raised with the sounds of old time mountain music, her sorties find themselves intertwined with...
 image: ''
 musiColor: ''
