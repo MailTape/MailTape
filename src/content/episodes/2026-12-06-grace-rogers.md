@@ -36,13 +36,13 @@ track7:
   title: Sluice - New Leicester
   color: dreamy
   link: https://df.mailta.pe/622/track7.mp3
-description: This morning we're delighted to welcome Grace Rogers to MailTape ! Based in Louisville, Kentucky and raised with the sounds of old time and traditional string band music from Bath County, her releases...
+description: This morning we're delighted to welcome Grace Rogers to MailTape ! Now based in Louisville, Kentucky, Rogers was raised by a family of musicians in Bath County, versed from a young age in the sounds o...
 image: https://df.mailta.pe/img/fbpic622.webp
 musiColor: https://df.mailta.pe/img/musicolor622.webp
 alignY: ''
 ---
 
-This morning we're delighted to welcome [Grace Rogers](https://sophomorelounge.bandcamp.com/album/silk-fence-s-t) to MailTape ! Based in Louisville, Kentucky and raised with the sounds of old time and traditional string band music from Bath County, her releases honour these practices while forging new futures alongside them. A poet as well as a songwriter and guitarist, her lyrics weave worlds in their own right, with imaginaries grounded by the sites, stories, and people she's grown up with and collected. 
+This morning we're delighted to welcome [Grace Rogers](https://sophomorelounge.bandcamp.com/album/silk-fence-s-t) to MailTape ! Now based in Louisville, Kentucky, Rogers was raised by a family of musicians in Bath County, versed from a young age in the sounds of old time and traditional string band music. Her releases honour these practices while forging new futures alongside them. A poet as well as a songwriter and guitarist, her lyrics weave worlds in their own right, with imaginaries grounded by the sites, stories, and people she's grown up with and collected. 
  # Guest's selection 
  ##  **[Nathan Gourley and Laura Feddersen](https://nathanandlaura.bandcamp.com/album/brightly-or-darkly)** - **An Spaílpin Fánach / Step it Out Joe**
  Grace Rogers: **"** I grew up playing traditional Kentucky music and always surrounded by fiddlers, but never Irish fiddlers. I didn’t know I liked Irish music at all until I met my dear friend Leo Shannon in 2022. We’d be playing old time tunes and he’d just sprinkle an Irish tune in here or there and it really began to pique my interest. A couple years ago he recommended this album by Boston-based Irish fiddlers [Nathan Gourley and Laura Fedderson.](https://nathanandlaura.bandcamp.com/album/brightly-or-darkly) I have listened to this album more than anything else over the past two years. It is the best twin fiddling I’ve ever heard (at least on tape). The way that they play around each other is brilliant. Their ornaments and stylistic choices are so distinct from each other, and there is a wonderful balance of playing together and accompanying one another. What’s more fun is that they are often tuned way down, so their strings are all floppy and resonant. One of my favorite musical memories from this year is listening to this whole album over the Bluetooth speakers in a sauna. Something about the combination of the loose stings and the heat was immensely relaxing. **"** 
