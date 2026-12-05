@@ -15,7 +15,7 @@ track4: null
 track5: null
 track6: null
 track7: null
-description: 'This morning... Guest''s selection Artist - Track Grace Rogers: " lorem ipsum " Artist - Track Grace Rogers: " lorem ipsum " Tropical Trash - Enemy Slab Grace Rogers: " I was standing in a kitchen in P...'
+description: 'This morning... Guest''s selection Nathan Gourley and Laura Feddersen - An Spaílpin Fánach / Step it Out Joe Grace Rogers: " I grew up playing traditional Kentucky music and always surrounded by fiddle...'
 image: ''
 musiColor: ''
 alignY: ''
@@ -23,10 +23,10 @@ alignY: ''
 
 This morning... 
  # Guest's selection 
- ## Artist - Track 
- Grace Rogers: **"** lorem ipsum **"** 
- ## Artist - Track 
- Grace Rogers: **"** lorem ipsum **"** 
+ ##  **Nathan Gourley and Laura Feddersen** - **An Spaílpin Fánach / Step it Out Joe**
+ Grace Rogers: **"** I grew up playing traditional Kentucky music and always surrounded by fiddlers, but never Irish fiddlers. I didn’t know I liked Irish music at all until I met my dear friend Leo Shannon in 2022. We’d be playing old time tunes and he’d just sprinkle an Irish tune in here or there and it really began to pique my interest. A couple years ago he recommended this album by Boston-based Irish fiddlers Nathan Gourley and Laura Fedderson. I have listened to this album more than anything else over the past two years. It is the best twin fiddling I’ve ever heard (at least on tape). The way that they play around each other is brilliant. Their ornaments and stylistic choices are so distinct from each other, and there is a wonderful balance of playing together and accompanying one another. What’s more fun is that they are often tuned way down, so their strings are all floppy and resonant. One of my favorite musical memories from this year is listening to this whole album over the Bluetooth speakers in a sauna. Something about the combination of the loose stings and the heat was immensely relaxing. **"** 
+ ## **Penny Goodwin** - Trade Winds 
+ Grace Rogers: **"** This tune came to me by recommendation from my Uncle Wes, the first person I turn to when I’m stumped on what to listen to. Penny Goodwin (b. 1939), is a Milwaukee, Wisconsin vocalist, primarily known for her participation in the local Jazz scene in the 70s & 80s. Her soul record, _Portrait of a Gemini_ was released in 1974, financed by a local dentist. She performed widely, but never gained major commercial success. I find her singing style so compelling, and the band on this record rocks as well. **"** 
  ## Tropical Trash - Enemy Slab 
  Grace Rogers: **"** I was standing in a kitchen in Pawtucket, Rhode Island with Dan Davis & Jim Marlowe when I realized that I’d never heard either of them sing. I asked if they could, and Dan reminded me that Jim was the lead singer in their band Tropical Trash. I felt so silly, because I’d been wearing my boyfriend’s Tropical Trash shirt for years, had known Jim just as long, and was standing in the very studio where “Southern Indiana Drone Footage” had been recorded, but had somehow never pulled the vinyl out of the sleeve (so to speak). 
 
