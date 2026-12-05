@@ -54,7 +54,7 @@ This morning we're delighted to welcome Grace Rogers to MailTape ! Based out of 
 So, this one is for the ladies—a reminder that you don’t have to wear your boyfriend’s band tee for 5 years before doing your homework. You, too, can enjoy the dulcet tones of Jim Marlowe and Ryan Davis spitting things like, “I was an unwoven flavor in the eyes of her dinner event,” into each others’ faces. And ain’t that just one more reason to thank God for feminism. This whole album is brilliant listen, but this song is my favorite, because it kind of falls apart in the middle and then comes back with twice the force at the end. From the Ohio Valley’s finest, kindest, and most well-behaved boys, this one’s called “Enemy Slab.”  **"** 
  # Curator's selection 
  ## Grace Rogers - Salyersville
- Sarah: **"** Speculative souths and imaginative futures on this work.  **"** 
+ Sarah: **"** This track arrives from Grace Rogers' debut album, released in 2023. She described writing this as poetry foremost, as she meditated on speculative souths and imaginative futures in Kentucky. Tremendously rich with details of landscape and clever quips of phrase,  **"** 
  ## Fatou Seidi Ghali - Migrid Noulhawan
  Sarah: **"** And more guitar momentum for our Sunday, a special release from Fatou Seidi Ghali, the Tuareg guitarist and signer of Les Filles de Illighadad :) The slight buzzing of the strings, the background chatter and soft laughing are almost like a railing for us to hold onto amidst the shining spiral of this wonderfully looping melody. **"** 
  ## Grace Rogers - Smoke 'Em 
