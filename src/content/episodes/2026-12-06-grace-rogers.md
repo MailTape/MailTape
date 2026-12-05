@@ -58,8 +58,8 @@ So, this one is for the ladies—a reminder that you don’t have to wear your b
  ## Fatou Seidi Ghali - Migrid Noulhawan
  Sarah: **"** A special release from Fatou Seidi Ghali, the Tuareg guitarist and signer of Les Filles de Illighadad :) The slight buzzing of the strings, the background chatter and soft laughing are almost like a railing for us to hold onto amidst the shining spiral of this wonderfully looping melody. **"** 
  ## Grace Rogers - Smoke 'Em 
- Sarah: **"** This track arrives from our guest's second album, Mad Dogs (quite a task to choose just one, the album flows together like one creature). Just as with Cowpocalypse, the release rises to the brim with Grace Rogers' clever, intricate poetry, with scenes to strike and characters to remember. **"** 
+ Sarah: **"** This track arrives from our guest's second album, Mad Dogs (quite a task to choose just one, the album flows together like one creature). Just as with Cowpocalypse, the release rises to the brim with Grace Rogers' clever, intricate poetry, with scenes that strike and characters to remember. **"** 
  ## Sluice - New Leicester 
- Sarah: **"** Struck by this creaking of the organ at the track's start. It widens before us like an inhale that hesitates, wondering if it should go on. And the lyrics here are just the same, at once swelling with nostalgia but then pulled onward by little lights of hope for the days to come. The ridges of sound seem to sneak up from the sparseness and silence, so seamless that we only trace them back when the quiet creeps back in. **"** 
+ Sarah: **"** Struck by this creaking of the organ at the track's start. It widens before us like an inhale that hesitates, wondering if it should go on. And the lyrics here are just the same, at once swelling with nostalgia but then pulled onward by little lights for the days to come. The ridges of sound seem to sneak up from the sparseness and silence, so seamless that we only trace them back when the quiet creeps back in. **"** 
 
  Thank you...
