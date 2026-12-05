@@ -1,5 +1,5 @@
 ---
-published: false
+published: true
 pubDate: 2026-12-06
 release: 622
 guest_name: Grace Rogers
@@ -55,11 +55,11 @@ So, this one is for the ladies—a reminder that you don’t have to wear your b
  # Curator's selection 
  ## Grace Rogers - Track 
  Sarah: **"** lorem ipsum **"** 
- ## Artist - Track 
+ ## Fatou Seidi Ghali - Migrid Noulhawan
  Sarah: **"** lorem ipsum **"** 
- ## Artist - Track 
+ ## Sung Mountains - Berries 
  Sarah: **"** lorem ipsum **"** 
- ## Artist - Track 
+ ## Sluice - New Leicester 
  Sarah: **"** lorem ipsum **"** 
 
  Thank you...
