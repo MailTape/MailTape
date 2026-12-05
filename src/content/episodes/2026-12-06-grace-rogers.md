@@ -8,9 +8,18 @@ guestPic: ''
 author: Sarah
 illustrator: Pierre-Julien Fieux
 writer: ''
-track1: null
-track2: null
-track3: null
+track1:
+  title: Nathan Gourley and Laura Feddersen - An Spaílpin Fánach / Step it Out Joe
+  color: vibrant
+  link: https://df.mailta.pe/622/track1.mp3
+track2:
+  title: Penny Goodwin - Trade Winds
+  color: bliss
+  link: https://df.mailta.pe/622/track2.mp3
+track3:
+  title: Tropical Trash - Enemy Slab
+  color: trippy
+  link: https://df.mailta.pe/622/track3.mp3
 track4: null
 track5: null
 track6: null
