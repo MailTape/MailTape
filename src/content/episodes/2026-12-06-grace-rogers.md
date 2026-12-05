@@ -56,10 +56,10 @@ So, this one is for the ladies—a reminder that you don’t have to wear your b
  ## Grace Rogers - Smoke 'Em 
  Sarah: **"** This track arrives from our guest's second album, Mad Dogs (quite a task to choose just one, the album flows together like one creature). Just as with Cowpocalypse, the release rises to the brim with Grace Rogers' clever, intricate poetry, with scenes that strike and characters to remember.  **"** 
  ## Fatou Seidi Ghali - Migrid Noulhawan
- Sarah: **"** More spinning and spiraling guitar momentum for our Sunday :) The slight buzzing of the strings, the background chatter and soft laughing are almost like a railing for us amidst the shining spiral of this wonderfully looping melody. **"** 
+ Sarah: **"** And more guitar momentum for our Sunday, a special release from Fatou Seidi Ghali, the Tuareg guitarist and signer of Les Filles de Illighadad :) The slight buzzing of the strings, the background chatter and soft laughing are almost like a railing for us to hold onto amidst the shining spiral of this wonderfully looping melody. **"** 
  ## Sung Mountains - Berries 
- Sarah: **"** lorem ipsum **"** 
+ Sarah: **"** I love the textures within this track,  **"** 
  ## Sluice - New Leicester 
- Sarah: **"** lorem ipsum **"** 
+ Sarah: **"** Stuck by this creaking of the organ at the track's start. It widens before us like an inhale that hesitates, wondering if it should go on. And the lyrics here are just the same, at once swelling with nostalgia but then pulled onward by little lights of hope for days to come. The ridges of sound seem to sneak up from the sparseness and silence, so seamless that we only trace them back when the quiet creeps back in. **"** 
 
  Thank you...
