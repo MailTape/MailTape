@@ -4,7 +4,7 @@ pubDate: 2026-12-06
 release: 622
 guest_name: Grace Rogers
 guest_color: dreamy
-guestPic: ''
+guestPic: https://df.mailta.pe/img/guestpic622.webp
 author: Sarah
 illustrator: Pierre-Julien Fieux
 writer: ''
