@@ -21,7 +21,7 @@ track3:
   color: trippy
   link: https://df.mailta.pe/622/track3.mp3
 track4:
-  title: Grace Rogers - Smoke 'Em
+  title: Grace Rogers - Salyersville
   color: vibrant
   link: https://df.mailta.pe/622/track4.mp3
 track5:
@@ -29,7 +29,7 @@ track5:
   color: bliss
   link: https://df.mailta.pe/622/track5.mp3
 track6:
-  title: Sung Mountains - Berries
+  title: Grace Rogers - Smoke 'Em
   color: dreamy
   link: https://df.mailta.pe/622/track6.mp3
 track7:
@@ -53,12 +53,12 @@ This morning we're delighted to welcome Grace Rogers to MailTape ! Based out of 
 
 So, this one is for the ladies—a reminder that you don’t have to wear your boyfriend’s band tee for 5 years before doing your homework. You, too, can enjoy the dulcet tones of Jim Marlowe and Ryan Davis spitting things like, “I was an unwoven flavor in the eyes of her dinner event,” into each others’ faces. And ain’t that just one more reason to thank God for feminism. This whole album is brilliant listen, but this song is my favorite, because it kind of falls apart in the middle and then comes back with twice the force at the end. From the Ohio Valley’s finest, kindest, and most well-behaved boys, this one’s called “Enemy Slab.”  **"** 
  # Curator's selection 
- ## Grace Rogers - Smoke 'Em 
- Sarah: **"** This track arrives from our guest's second album, Mad Dogs (quite a task to choose just one, the album flows together like one creature). Just as with Cowpocalypse, the release rises to the brim with Grace Rogers' clever, intricate poetry, with scenes that strike and characters to remember.  **"** 
+ ## Grace Rogers - Salyersville
+ Sarah: **"** Speculative souths and imaginative futures on this work.  **"** 
  ## Fatou Seidi Ghali - Migrid Noulhawan
  Sarah: **"** And more guitar momentum for our Sunday, a special release from Fatou Seidi Ghali, the Tuareg guitarist and signer of Les Filles de Illighadad :) The slight buzzing of the strings, the background chatter and soft laughing are almost like a railing for us to hold onto amidst the shining spiral of this wonderfully looping melody. **"** 
- ## Sung Mountains - Berries 
- Sarah: **"** I love the textures within this track,  **"** 
+ ## Grace Rogers - Smoke 'Em 
+ Sarah: **"** This track arrives from our guest's second album, Mad Dogs (quite a task to choose just one, the album flows together like one creature). Just as with Cowpocalypse, the release rises to the brim with Grace Rogers' clever, intricate poetry, with scenes that strike and characters to remember. **"** 
  ## Sluice - New Leicester 
  Sarah: **"** Struck by this creaking of the organ at the track's start. It widens before us like an inhale that hesitates, wondering if it should go on. And the lyrics here are just the same, at once swelling with nostalgia but then pulled onward by little lights of hope for days to come. The ridges of sound seem to sneak up from the sparseness and silence, so seamless that we only trace them back when the quiet creeps back in. **"** 
 
