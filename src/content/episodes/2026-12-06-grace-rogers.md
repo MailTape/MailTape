@@ -22,7 +22,7 @@ track3:
   link: https://df.mailta.pe/622/track3.mp3
 track4:
   title: Grace Rogers - Salyersville
-  color: vibrant
+  color: dreamy
   link: https://df.mailta.pe/622/track4.mp3
 track5:
   title: Fatou Seidi Ghali - Migrid Noulhawan
@@ -30,7 +30,7 @@ track5:
   link: https://df.mailta.pe/622/track5.mp3
 track6:
   title: Grace Rogers - Smoke 'Em
-  color: dreamy
+  color: vibrant
   link: https://df.mailta.pe/622/track6.mp3
 track7:
   title: Sluice - New Leicester
