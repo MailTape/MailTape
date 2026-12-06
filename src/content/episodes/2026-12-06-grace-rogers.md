@@ -62,4 +62,4 @@ So, this one is for the ladies—a reminder that you don’t have to wear your b
  ## [Sluice](https://sluice.bandcamp.com/album/companion) - New Leicester 
  Sarah: **"** Fascinated by this creaking of the organ at the track's start. It widens before us like an inhale that hesitates, wondering if it should go on, before surging into sound. And the lyrics here are just the same, at once swelling with nostalgia but then pulled forward by little lights for the days to come. The ridges of sound sneak up from the sparseness and silence, so seamless that we can only trace them when the quiet creeps back in. **"** 
 
- Thank you for joining us this Sunday ! Our love to Grace Rogers for her thoughtful selection and to Pierre-Julien Fieux for this episode's vibrant artwork. Until next time :))
+ Thank you for joining us this Sunday ! Our love to Grace Rogers for her thoughtful selection and to Pierre-Julien Fieux for this episode's vibrant artwork. Until next time :)))
