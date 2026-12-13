@@ -38,7 +38,7 @@ track7:
   link: https://df.mailta.pe/623/track7.mp3
 description: This morning, we didn't feel like getting out of bed. It's cold outside, and we've turned the heating system down to the minimum at home because it's more eco-friendly. And also because it costs too m...
 image: https://df.mailta.pe/img/fbpic623.webp
-musiColor: ''
+musiColor: https://df.mailta.pe/img/musicolor623.webp
 alignY: ''
 ---
 
