@@ -42,7 +42,7 @@ musiColor: https://df.mailta.pe/img/musicolor623.webp
 alignY: ''
 ---
 
-This morning, we didn't feel like getting out of bed. It's cold outside, and we've turned the heating system down to the minimum at home because it's more eco-friendly. And also because it costs too much ^^' Hibernation mode is gradually kicking in. We're slowing down, taking the time to rest. But that doesn’t stop us from living. Our selections adapt to the season. So today we're offering you a lovely winter cocktail, a blend of dreaminess, sunshine, and musical bliss.
+This morning, we didn't feel like getting out of bed. It's cold outside, and we've turned the heating system down to the minimum at home because it's more eco-friendly. And also because it costs too much... Hibernation mode is gradually kicking in. We're slowing down, taking the time to rest. But that doesn’t stop us from living. Our selections adapt to the season. So today we're offering you a lovely winter cocktail, a blend of dreaminess, sunshine, and musical bliss.
 
 Our guest today is [Gabriella Olivo](https://gabriellaolivo.bandcamp.com/music), a Quebec singer of Mexican origin, who embodies this mix of hot and cold, that delightful combination of genres and these multiple influences that delight ears in search of originality. On [her album released](https://gabriellaolivo.bandcamp.com/album/reflexiones) a few weeks ago, she sings in English, French, and Spanish. The sound is sometimes classical, sometimes electronic. The rhythms are sometimes slow, cool, very downtempo, sometimes swaying, sunny, and tinged with exoticism. An indie pop that is not limited to its own boundaries and allows itself to explore other horizons…
 
